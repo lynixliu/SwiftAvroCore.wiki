@@ -1,12 +1,30 @@
-Welcome to the SwiftAvroCore wiki!💙💛
+# SwiftAvroCore Wiki
 
-Branches:
+SwiftAvroCore implements the full [Apache Avro™](https://avro.apache.org) specification for Swift — schema parsing, binary and JSON encoding/decoding, schema evolution, IPC framing and handshake, and async container file I/O.
 
-* master, the latest stable version, same as the lest version tag
-* develop, the latest development version, all unit test pass, but not fully tested, don't use it in production
-* other branches, new feature or bug fix branch, will be merged to develop branch after finished.
+It is the foundation of the **SwiftAvro** stack, which is growing into three layered products in version 2.0:
 
-Plan in v0.3.x
+| Product | What it adds | Platforms |
+|---|---|---|
+| `SwiftAvroCore` | Codec, schema, framing, IPC protocol, async file container | macOS 12+, iOS 15+ |
+| `SwiftAvroRpc` *(2.0)* | NIO transport, TCP/HTTP server & client, gRPC-style service layer | macOS 15+, iOS 18+ |
+| `SwiftAvroCluster` *(planned)* | Distributed membership, service registry, health monitor | macOS 15+ |
 
-* Improve the public interface of File IO 
-* Simplify the public interface of Protocol message call
+## Pages
+
+- [[Usage]] — how to use SwiftAvroCore today (codec, IPC, file container)
+- [[Plan for 2.0]] — roadmap and open issues for the 2.0 release
+
+## Branches
+
+| Branch | Purpose |
+|---|---|
+| `master` | Latest stable release |
+| `develop` | Integration branch — all tests pass, not production-ready |
+| feature branches | Merged to `develop` when complete |
+
+## Links
+
+- [GitHub Project — SwiftAvro 2.0](https://github.com/users/lynixliu/projects/1)
+- [Issue tracker](https://github.com/lynixliu/SwiftAvroCore/issues)
+- [Apache Avro specification](https://avro.apache.org/docs/current/specification/)
